@@ -49,7 +49,7 @@ LIMIT 20;
 
 ## Notes
 
-- All HANA tables are qualified with the `"SLSS_LIVE"` schema throughout.
+- All HANA tables are qualified with the `"HANA_SAP"` schema throughout.
 - `sales_invoice_data`, `incoming_payment_data`, and `invoice_aging_data`
   upsert on a stable key (`doc_entry` [+ `line_num` for invoice lines]) —
   safe to re-run.
