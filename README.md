@@ -1,6 +1,6 @@
 # SLSS SAP HANA to Postgres Pipelines
 
-Airflow DAGs that extract data from SAP HANA (schema `SLSS_LIVE`) and load it
+Airflow DAGs that extract data from SAP HANA (schema `HANA_SAP`) and load it
 into Postgres (schema `sap`), for reporting/BI use.
 
 ## DAGs
